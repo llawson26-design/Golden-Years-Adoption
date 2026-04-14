@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Year Adoptions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="travel-overlay" class="travel-overlay hidden">
+      <div class="travel-card">
+        <p class="travel-label">Cruising to</p>
+        <h2 id="travel-destination">The Next Stop</h2>
+        <div class="travel-road">
+          <div class="car">
+            <span class="car-body"></span>
+            <span class="car-wheel left"></span>
+            <span class="car-wheel right"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="start-screen" class="start-screen">
+      <div class="scanlines"></div>
+      <div class="start-panel">
+        <p class="eyebrow">1980s inspired arcade matching adventure</p>
+        <h1>Golden Year Adoptions</h1>
+        <p class="start-copy">
+          You are the newest worker at a senior dog adoption center. Learn what each family needs,
+          uncover every dog's personality, and make the best match to earn cash, upgrade your empty
+          home, and complete a full seven-day week.
+        </p>
+        <div class="start-features">
+          <span>7 days</span>
+          <span>5 locations</span>
+          <span>shop upgrades</span>
+          <span>mini-games</span>
+        </div>
+        <button id="start-button" class="primary-button">Start Game</button>
+        <p class="start-tip">Tip: Use the map buttons to travel. Every correct match pays better.</p>
+      </div>
+    </section>
+
+    <main id="game-shell" class="game-shell hidden">
+      <header class="hud">
+        <div class="brand-block">
+          <p class="eyebrow">Golden Year Adoptions</p>
+          <h2 id="day-title">Day 1</h2>
+        </div>
+        <div class="hud-stats">
+          <div class="stat-box">
+            <span class="stat-label">Money</span>
+            <strong id="money-display">$0</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Location</span>
+            <strong id="location-display">Home</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Matches</span>
+            <strong id="matches-display">0 / 0</strong>
+          </div>
+        </div>
+      </header>
+
+      <nav class="map-bar">
+        <button class="map-button active" data-location="home">Home</button>
+        <button class="map-button" data-location="shop">Shop</button>
+        <button class="map-button" data-location="checkin">Check-In</button>
+        <button class="map-button" data-location="kennels">Kennels</button>
+        <button class="map-button" data-location="match">Match Desk</button>
+      </nav>
+
+      <section class="tips-bar">
+        <div>
+          <strong>Directions:</strong>
+          <span id="directions-text"></span>
+        </div>
+        <div>
+          <strong>Helpful Tip:</strong>
+          <span id="tips-text"></span>
+        </div>
+      </section>
+
+      <section class="layout-grid">
+        <div class="left-column">
+          <section class="scene-panel">
+            <div class="scene-header">
+              <div>
+                <p class="eyebrow">Current stop</p>
+                <h3 id="scene-title">Your Home</h3>
+              </div>
+              <button id="next-day-button" class="secondary-button hidden">Start Next Day</button>
+            </div>
+            <div id="scene-stage" class="scene-stage"></div>
+          </section>
+        </div>
+
+        <aside class="right-column">
+          <section class="panel">
+            <div class="panel-header">
+              <h3>Day Queue</h3>
+            </div>
+            <div id="queue-panel" class="queue-panel"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <h3>Notebook</h3>
+            </div>
+            <div id="notebook-panel" class="notebook-panel"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-header">
+              <h3>Messages</h3>
+            </div>
+            <div id="log-panel" class="log-panel"></div>
+          </section>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
